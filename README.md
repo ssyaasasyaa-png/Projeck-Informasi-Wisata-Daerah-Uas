@@ -78,7 +78,7 @@ Alternatif: `python -m http.server 8000` di folder project, lalu buka `http://lo
 ![Tentang Kami](screenshots/tentang-kami.png)
 
 ### Halaman Kontak
-![Halaman Kontak](screenshots/kontak.png)
+![Halaman Kontak](<screenshots/kontak.png>)
 
 ## Tautan
 - Website: _(isi setelah GitHub Pages aktif)_
