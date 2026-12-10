@@ -72,13 +72,15 @@ Alternatif: `python -m http.server 8000` di folder project, lalu buka `http://lo
 ![Detail Paket Wisata](screenshots/detail-paket.png)
 
 ### Halaman Pemesanan
-![Formulir Pemesanan](screenshots/pemesanan.png)
+![Formulir Pemesanan]<img width="946" height="481" alt="Pemesanan" src="https://github.com/user-attachments/assets/7ee36141-27d7-4a03-9540-5dd07f2c2336" />
 
 ### Halaman Tentang Kami
-![Tentang Kami](<img width="957" height="461" alt="Tentang Kami" src="https://github.com/user-attachments/assets/79387783-a7b7-4785-a743-d8aad8fb0994" />)
+![Tentang Kami]<img width="957" height="461" alt="Tentang Kami" src="https://github.com/user-attachments/assets/c084eab4-7615-4692-aa00-c908a0adfac3" />
+
 
 ### Halaman Kontak
-![Halaman Kontak](<img width="959" height="445" alt="Kontak" src="https://github.com/user-attachments/assets/bd669ba9-ff53-4742-a6ee-8a7c3b4fe229>)
+![Halaman Kontak]<img width="959" height="445" alt="Kontak" src="https://github.com/user-attachments/assets/69c06471-e555-45e7-a410-b8dd16a5c92d" />
+
 ## Tautan
 - Website: _(isi setelah GitHub Pages aktif)_
 - **Video tutorial:** https://youtu.be/GZltkLBhoxQ
