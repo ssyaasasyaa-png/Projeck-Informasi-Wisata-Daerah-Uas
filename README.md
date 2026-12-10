@@ -85,8 +85,8 @@ Alternatif: `python -m http.server 8000` di folder project, lalu buka `http://lo
 <img width="959" height="445" alt="Kontak" src="https://github.com/user-attachments/assets/69c06471-e555-45e7-a410-b8dd16a5c92d" />
 
 ## Tautan
-- **Website:**https://github.com/ssyaasasyaa-png/Projeck-Informasi-Wisata-Daerah-Uas.git
-- **Video tutorial:** https://youtu.be/GZltkLBhoxQ
+- **Website**https://github.com/ssyaasasyaa-png/Projeck-Informasi-Wisata-Daerah-Uas.git
+- **Video tutorial** https://youtu.be/GZltkLBhoxQ
 
 ## Catatan
 Seluruh data harga, durasi, fasilitas, jadwal keberangkatan, kontak, dan transaksi pemesanan merupakan **data simulasi** untuk keperluan tugas; tidak ada pembayaran, pemesanan sungguhan, maupun database server (data riwayat tersimpan di `localStorage` browser). Aset gambar destinasi disimpan secara lokal di folder `assets/images/` (menggunakan foto untuk Bali, Bromo, Labuan Bajo, Raja Ampat, dan Yogyakarta, serta ilustrasi SVG untuk Lombok) dan dapat diganti dengan foto sendiri atau berlisensi bebas, lalu sesuaikan jalur `gambar` pada `data/paket-wisata.json`.
