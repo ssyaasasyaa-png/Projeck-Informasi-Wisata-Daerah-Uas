@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jelajah Nusantara - Informasi dan Pemesanan Paket Wisata</title>
+<meta name="description" content="Jelajah Nusantara: lihat paket wisata Indonesia dan simulasikan pemesanan.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar" id="navbar">
+  <a class="logo" href="#beranda"><span class="logo-ikon" aria-hidden="true">🧭</span> Jelajah Nusantara</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false">☰</button>
+  <nav id="menu" aria-label="Navigasi utama">
+    <a href="#beranda">Beranda</a>
+    <a href="#paket">Paket Wisata</a>
+    <a href="#tentang">Tentang Kami</a>
+    <a href="#pemesanan">Pemesanan</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+</header>
+
+<main>
+<!-- ===== BERANDA ===== -->
+<section id="beranda" class="hero">
+  <div class="awan a1"></div><div class="awan a2"></div><div class="awan a3"></div>
+  <div class="hero-isi">
+    <span class="eyebrow terang">✈ Paket wisata Indonesia </span>
+    <h1>Jelajahi <span id="kataGanti" class="ganti">Nusantara</span> bersama kami</h1>
+    <p>Bandingkan paket wisata Bali, Yogyakarta, Labuan Bajo, Raja Ampat, Bromo, dan Lombok, lalu simulasikan pemesanannya dalam beberapa langkah.</p>
+    <a class="btn" href="#paket" id="btnJelajah">Jelajahi Paket</a>
+    <a class="btn btn-garis" href="#pemesanan">Pesan sekarang</a>
+  </div>
+  <div class="hero-cari" role="search" aria-label="Pencarian cepat">
+    <div><label for="heroKata">Mau ke mana?</label><input type="search" id="heroKata" placeholder="Bali, Bromo, Raja Ampat..."></div>
+    <div><label for="heroKat">Jenis wisata</label><select id="heroKat"><option value="">Semua</option><option>Pantai</option><option>Budaya</option><option>Bahari</option><option>Gunung</option></select></div>
+    <button type="button" class="btn" id="heroCari">Cari paket</button>
+  </div>
+</section>
+<svg class="gelombang" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C240 90 480 0 720 40 S1200 80 1440 30 V80 H0Z" fill="#F3F8FB"/></svg>
+
+<section class="wrap reveal" aria-labelledby="judulKeunggulan">
+  <span class="eyebrow">Keunggulan</span>
+  <h2 id="judulKeunggulan">Kenapa memesan lewat Jelajah Nusantara</h2>
+  <div class="keunggulan">
+    <article><span aria-hidden="true">💰</span><h3>Harga jelas</h3><p>Harga per orang dan estimasi total tampil sebelum kamu memesan.</p></article>
+    <article><span aria-hidden="true">🗓️</span><h3>Jadwal terbuka</h3><p>Durasi, jadwal keberangkatan, dan itinerari bisa dilihat di detail paket.</p></article>
+    <article><span aria-hidden="true">🔎</span><h3>Mudah dicari</h3><p>Cari berdasarkan nama atau lokasi, lalu saring dengan kategori dan harga.</p></article>
+    <article><span aria-hidden="true">📱</span><h3>Nyaman di HP</h3><p>Tampilan menyesuaikan layar laptop, tablet, dan smartphone.</p></article>
+  </div>
+</section>
+
+<section class="wrap reveal" aria-labelledby="judulUnggulan">
+  <span class="eyebrow">Pilihan favorit</span>
+  <h2 id="judulUnggulan">Destinasi unggulan</h2>
+  <div id="unggulan" class="grid grid-kecil"></div>
+  <ul class="statistik" aria-label="Ringkasan data">
+    <li><strong id="statPaket">0</strong> paket contoh</li>
+    <li><strong id="statHarga">-</strong> harga mulai dari</li>
+    <li><strong id="statPesan">0</strong> pemesanan tersimpan di browser ini</li>
+  </ul>
+</section>
+
+<section class="wrap reveal" aria-labelledby="judulLangkah">
+  <span class="eyebrow">Mudah</span>
+  <h2 id="judulLangkah">Cara memesan</h2>
+  <div class="langkah">
+    <article><span class="no">1</span><h3>Pilih paket</h3><p>Cari dan saring paket sesuai tujuan dan anggaran.</p></article>
+    <article><span class="no">2</span><h3>Lihat detail</h3><p>Baca fasilitas, jadwal, dan rencana perjalanan.</p></article>
+    <article><span class="no">3</span><h3>Isi formulir</h3><p>Masukkan data diri, tanggal, dan jumlah peserta.</p></article>
+    <article><span class="no">4</span><h3>Pesanan tersimpan</h3><p>Pemesanan muncul di tabel dan bisa kamu hapus kapan saja.</p></article>
+  </div>
+</section>
+
+<!-- ===== PAKET WISATA ===== -->
+<section id="paket" class="wrap reveal">
+  <span class="eyebrow">Paket wisata</span>
+  <h2>Paket wisata</h2>
+  <p class="sim">Seluruh paket, harga, dan jadwal adalah data simulasi untuk tugas kuliah, bukan penawaran nyata.</p>
+  <div class="filter">
+    <div><label for="cari">Cari paket</label><input type="search" id="cari" placeholder="Nama atau lokasi..."></div>
+    <div><label for="kategori">Kategori</label>
+      <select id="kategori"><option value="">Semua kategori</option><option>Pantai</option><option>Budaya</option><option>Bahari</option><option>Gunung</option></select></div>
+    <div><label for="rentangHarga">Rentang harga</label>
+      <select id="rentangHarga"><option value="">Semua harga</option><option value="murah">Di bawah Rp3 juta</option><option value="sedang">Rp3 juta - Rp6 juta</option><option value="mahal">Di atas Rp6 juta</option></select></div>
+    <button type="button" class="btn btn-garis-gelap" id="resetFilter">Reset filter</button>
+  </div>
+  <p id="statusPaket" class="status" role="status"></p>
+  <p id="jumlahHasil" class="status"></p>
+  <div id="daftarPaket" class="grid"></div>
+  <p id="kosong" class="status kosong" hidden>Tidak ada paket yang cocok. Ubah kata kunci atau klik Reset filter.</p>
+</section>
+
+<!-- ===== TENTANG KAMI ===== -->
+<section id="tentang" class="tentang reveal">
+  <div class="wrap">
+    <h2>Tentang kami</h2>
+    <p>Jelajah Nusantara adalah website simulasi pemesanan paket wisata yang dibuat sebagai tugas UAS Pemrograman Web 1. Tujuannya membantu pengguna membandingkan paket, melihat detail perjalanan, dan mencoba alur pemesanan tanpa backend.</p>
+    <p>Website ini bukan perusahaan atau biro perjalanan nyata. Tidak ada pembayaran atau pemesanan sungguhan, dan data pemesanan hanya tersimpan di browser yang kamu pakai.</p>
+  </div>
+</section>
+
+<!-- ===== PEMESANAN ===== -->
+<section id="pemesanan" class="wrap pesan reveal">
+  <div class="kotak">
+    <h2>Formulir pemesanan</h2>
+    <form id="formPesan" novalidate>
+      <div class="field"><label for="nama">Nama lengkap <span class="req">*</span></label><input id="nama" type="text" autocomplete="name"><small class="err" id="err-nama"></small></div>
+      <div class="field"><label for="email">Email <span class="req">*</span></label><input id="email" type="email" autocomplete="email"><small class="err" id="err-email"></small></div>
+      <div class="field"><label for="telp">Nomor telepon <span class="req">*</span></label><input id="telp" type="tel" placeholder="08xxxxxxxxxx" autocomplete="tel"><small class="err" id="err-telp"></small></div>
+      <div class="field"><label for="pilihPaket">Paket wisata <span class="req">*</span></label><select id="pilihPaket"><option value="">Pilih paket</option></select><small class="err" id="err-pilihPaket"></small></div>
+      <div class="baris">
+        <div class="field"><label for="tanggal">Tanggal keberangkatan <span class="req">*</span></label><input id="tanggal" type="date"><small class="err" id="err-tanggal"></small></div>
+        <div class="field"><label for="jumlah">Jumlah peserta <span class="req">*</span></label><input id="jumlah" type="number" min="1" max="50" value="1"><small class="err" id="err-jumlah"></small></div>
+      </div>
+      <div class="field"><label for="catatan">Catatan tambahan</label><textarea id="catatan" rows="2" maxlength="150"></textarea><small id="hitung">0/150</small></div>
+      <div id="previewPaket" class="preview" hidden></div>
+      <p id="estimasi" class="estimasi">Estimasi total: Rp0</p>
+      <button type="submit" class="btn">Kirim pemesanan</button>
+      <p id="notif" class="notif" role="status" hidden></p>
+    </form>
+  </div>
+  <div>
+    <h2>Daftar pemesanan</h2>
+    <div class="tabel-wrap">
+      <table>
+        <thead><tr><th>No</th><th>Pemesan</th><th>Paket</th><th>Keberangkatan</th><th>Peserta</th><th>Aksi</th></tr></thead>
+        <tbody id="tabelPesan"></tbody>
+      </table>
+    </div>
+    <p id="kosongPesan" class="status">Belum ada pemesanan. Isi formulir untuk menambah.</p>
+    <p class="total">Total estimasi seluruh pemesanan: <strong id="totalSemua">Rp0</strong></p>
+  </div>
+</section>
+
+<!-- ===== KONTAK ===== -->
+<section id="kontak" class="wrap reveal">
+  <span class="eyebrow">Hubungi kami</span>
+  <h2>Kontak</h2>
+  <p class="sim"></p>
+  <div class="kontak-grid">
+    <ul class="info-kontak">
+      <li><strong>Email:</strong> info@jelajahnusantara.example </li>
+      <li><strong>Telepon:</strong> 0812-0907-8764 </li>
+      <li><strong>Alamat:</strong> Jl. Bayangkara No. 1, Serang, Banten </li>
+      <li><strong>Jam layanan:</strong> Senin-Jumat, 09.00-17.00 </li>
+    </ul>
+    <form id="formKontak" class="kotak" novalidate>
+      <div class="field"><label for="kNama">Nama <span class="req">*</span></label><input id="kNama" type="text"><small class="err" id="err-kNama"></small></div>
+      <div class="field"><label for="kEmail">Email <span class="req">*</span></label><input id="kEmail" type="email"><small class="err" id="err-kEmail"></small></div>
+      <div class="field"><label for="kPesan">Pesan <span class="req">*</span></label><textarea id="kPesan" rows="3"></textarea><small class="err" id="err-kPesan"></small></div>
+      <button type="submit" class="btn">Kirim pesan</button>
+      <p id="notifKontak" class="notif" role="status" hidden></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div><h3>Jelajah Nusantara</h3><p>Website simulasi informasi dan pemesanan paket wisata Indonesia.</p></div>
+    <div><h3>Navigasi</h3><p><a href="#beranda">Beranda</a> - <a href="#paket">Paket Wisata</a> - <a href="#tentang">Tentang Kami</a> - <a href="#pemesanan">Pemesanan</a> - <a href="#kontak">Kontak</a></p></div>
+    <div><h3>Kontak (simulasi)</h3><p>info@jelajahnusantara.example<br>0812-0907-8764</p></div>
+  </div>
+  <p class="hak">&copy; 2026 Jelajah Nusantara. Proyek UAS Pemrograman Web 1 Syasya Nadia herlani (241091700343).</p>
+</footer>
+
+<!-- ===== MODAL DETAIL PAKET ===== -->
+<div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalJudul">
+  <div class="modal-kotak">
+    <button class="modal-tutup" id="modalTutup" aria-label="Tutup detail">&times;</button>
+    <div id="modalIsi"></div>
+    <button class="btn" id="modalPesan">Pesan paket ini</button>
+  </div>
+</div>
+<button id="keAtas" class="ke-atas" aria-label="Kembali ke atas">↑</button>
+<div id="toast" class="toast" role="alert"></div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
