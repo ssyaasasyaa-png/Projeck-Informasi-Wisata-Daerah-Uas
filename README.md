@@ -63,29 +63,29 @@ Alternatif: `python -m http.server 8000` di folder project, lalu buka `http://lo
 ## Screenshot
 
 ### Halaman Beranda
-![Halaman Beranda]<img width="957" height="445" alt="Beranda" src="https://github.com/user-attachments/assets/8f224fc4-95c1-43c8-8eee-f09927dc7ae4" />
+<img width="957" height="445" alt="Beranda" src="https://github.com/user-attachments/assets/8f224fc4-95c1-43c8-8eee-f09927dc7ae4" />
 
 
 ### Halaman Paket Wisata
-![Halaman Paket Wisata]<img width="958" height="447" alt="Halaman Paket Wisata" src="https://github.com/user-attachments/assets/a291233d-b987-4f3b-a6d1-4ce7f196b58d" />
+<img width="958" height="447" alt="Halaman Paket Wisata" src="https://github.com/user-attachments/assets/a291233d-b987-4f3b-a6d1-4ce7f196b58d" />
 
 
 ### Halaman Detail Paket Wisata
-![Detail Paket Wisata]<img width="958" height="449" alt="Paket Wisata" src="https://github.com/user-attachments/assets/63503844-1088-48ba-9292-d771e9778b71" />
+<img width="958" height="449" alt="Paket Wisata" src="https://github.com/user-attachments/assets/63503844-1088-48ba-9292-d771e9778b71" />
 
 
 ### Halaman Pemesanan
-![Formulir Pemesanan]<img width="946" height="481" alt="Pemesanan" src="https://github.com/user-attachments/assets/7ee36141-27d7-4a03-9540-5dd07f2c2336" />
+<img width="946" height="481" alt="Pemesanan" src="https://github.com/user-attachments/assets/7ee36141-27d7-4a03-9540-5dd07f2c2336" />
 
 ### Halaman Tentang Kami
-![Tentang Kami]<img width="957" height="461" alt="Tentang Kami" src="https://github.com/user-attachments/assets/c084eab4-7615-4692-aa00-c908a0adfac3" />
+<img width="957" height="461" alt="Tentang Kami" src="https://github.com/user-attachments/assets/c084eab4-7615-4692-aa00-c908a0adfac3" />
 
 
 ### Halaman Kontak
-![Halaman Kontak]<img width="959" height="445" alt="Kontak" src="https://github.com/user-attachments/assets/69c06471-e555-45e7-a410-b8dd16a5c92d" />
+<img width="959" height="445" alt="Kontak" src="https://github.com/user-attachments/assets/69c06471-e555-45e7-a410-b8dd16a5c92d" />
 
 ## Tautan
-- Website: _(isi setelah GitHub Pages aktif)_
+- **Website:**https://github.com/ssyaasasyaa-png/Projeck-Informasi-Wisata-Daerah-Uas.git
 - **Video tutorial:** https://youtu.be/GZltkLBhoxQ
 
 ## Catatan
