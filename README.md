@@ -82,7 +82,7 @@ Alternatif: `python -m http.server 8000` di folder project, lalu buka `http://lo
 
 ## Tautan
 - Website: _(isi setelah GitHub Pages aktif)_
-- Video tutorial: _(isi setelah video diunggah)_
+- **Video tutorial:** https://youtu.be/GZltkLBhoxQ
 
 ## Catatan
 Seluruh data harga, durasi, fasilitas, jadwal keberangkatan, kontak, dan transaksi pemesanan merupakan **data simulasi** untuk keperluan tugas; tidak ada pembayaran, pemesanan sungguhan, maupun database server (data riwayat tersimpan di `localStorage` browser). Aset gambar destinasi disimpan secara lokal di folder `assets/images/` (menggunakan foto untuk Bali, Bromo, Labuan Bajo, Raja Ampat, dan Yogyakarta, serta ilustrasi SVG untuk Lombok) dan dapat diganti dengan foto sendiri atau berlisensi bebas, lalu sesuaikan jalur `gambar` pada `data/paket-wisata.json`.
