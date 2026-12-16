@@ -1,0 +1,131 @@
+[
+  {
+    "id": 1,
+    "nama": "Pesona Bali",
+    "lokasi": "Bali",
+    "kategori": "Pantai",
+    "harga": 2500000,
+    "durasi": "3 Hari 2 Malam",
+    "gambar": "assets/images/bali.webp",
+    "deskripsi": "Nikmati keindahan pantai, pura, dan pemandangan matahari terbenam di Bali.",
+    "fasilitas": [
+      "Hotel 2 malam",
+      "Transportasi wisata",
+      "Pemandu wisata",
+      "Tiket masuk wisata"
+    ],
+    "jadwal": [
+      "Hari 1: Penjemputan dan wisata pantai",
+      "Hari 2: Mengunjungi pura dan destinasi pilihan",
+      "Hari 3: Sarapan dan perjalanan pulang"
+    ]
+  },
+  {
+    "id": 2,
+    "nama": "Wisata Budaya Yogyakarta",
+    "lokasi": "Yogyakarta",
+    "kategori": "Budaya",
+    "harga": 1800000,
+    "durasi": "3 Hari 2 Malam",
+    "gambar": "assets/images/yogyakarta.webp",
+    "deskripsi": "Jelajahi wisata budaya, suasana Malioboro, dan keunikan kota Yogyakarta.",
+    "fasilitas": [
+      "Hotel 2 malam",
+      "Transportasi wisata",
+      "Pemandu wisata",
+      "Tiket masuk wisata"
+    ],
+    "jadwal": [
+      "Hari 1: Tiba dan wisata kota",
+      "Hari 2: Wisata budaya dan Malioboro",
+      "Hari 3: Sarapan dan perjalanan pulang"
+    ]
+  },
+  {
+    "id": 3,
+    "nama": "Petualangan Labuan Bajo",
+    "lokasi": "Labuan Bajo",
+    "kategori": "Bahari",
+    "harga": 4500000,
+    "durasi": "4 Hari 3 Malam",
+    "gambar": "assets/images/labuan-bajo.webp",
+    "deskripsi": "Nikmati panorama pulau, laut biru, dan keindahan alam Labuan Bajo.",
+    "fasilitas": [
+      "Penginapan 3 malam",
+      "Transportasi wisata",
+      "Pemandu wisata",
+      "Perjalanan perahu"
+    ],
+    "jadwal": [
+      "Hari 1: Tiba di Labuan Bajo",
+      "Hari 2: Perjalanan wisata laut",
+      "Hari 3: Menjelajahi panorama pulau",
+      "Hari 4: Sarapan dan perjalanan pulang"
+    ]
+  },
+  {
+    "id": 4,
+    "nama": "Eksplorasi Raja Ampat",
+    "lokasi": "Raja Ampat",
+    "kategori": "Bahari",
+    "harga": 7500000,
+    "durasi": "4 Hari 3 Malam",
+    "gambar": "assets/images/raja-ampat.webp",
+    "deskripsi": "Temukan keindahan pulau karang dan perairan jernih Raja Ampat.",
+    "fasilitas": [
+      "Penginapan 3 malam",
+      "Transportasi wisata",
+      "Pemandu wisata",
+      "Perjalanan perahu"
+    ],
+    "jadwal": [
+      "Hari 1: Tiba dan check-in",
+      "Hari 2: Menjelajahi pulau dan perairan",
+      "Hari 3: Wisata alam dan bersantai",
+      "Hari 4: Perjalanan pulang"
+    ]
+  },
+  {
+    "id": 5,
+    "nama": "Sunrise Gunung Bromo",
+    "lokasi": "Bromo",
+    "kategori": "Gunung",
+    "harga": 2200000,
+    "durasi": "2 Hari 1 Malam",
+    "gambar": "assets/images/bromo.webp",
+    "deskripsi": "Nikmati pemandangan pegunungan, lautan pasir, dan matahari terbit di Bromo.",
+    "fasilitas": [
+      "Penginapan 1 malam",
+      "Transportasi wisata",
+      "Pemandu wisata",
+      "Jeep wisata"
+    ],
+    "jadwal": [
+      "Hari 1: Tiba dan istirahat",
+      "Hari 2: Menikmati sunrise dan lautan pasir"
+    ]
+  },
+  {
+  
+  "id": 6,
+  "nama": "Liburan Eksotis Lombok",
+  "lokasi": "Lombok",
+  "kategori": "Pantai",
+  "harga": 2800000,
+  "durasi": "3 Hari 2 Malam",
+  "gambar": "assets/images/lombok.jpeg",
+  "deskripsi": "Nikmati pantai, pemandangan alam, dan suasana liburan di Lombok.",
+  "fasilitas": [
+    "Hotel 2 malam",
+    "Transportasi wisata",
+    "Pemandu wisata",
+    "Tiket masuk wisata"
+  ],
+  "jadwal": [
+    "Hari 1: Tiba dan wisata pantai",
+    "Hari 2: Menjelajahi alam Lombok",
+    "Hari 3: Sarapan dan perjalanan pulang"
+  ]
+}
+
+]
