@@ -85,7 +85,7 @@ Alternatif: `python -m http.server 8000` di folder project, lalu buka `http://lo
 <img width="959" height="445" alt="Kontak" src="https://github.com/user-attachments/assets/69c06471-e555-45e7-a410-b8dd16a5c92d" />
 
 ## Tautan
-- **Website**https://github.com/ssyaasasyaa-png/Projeck-Informasi-Wisata-Daerah-Uas.git
+- **Website**https://drive.google.com/drive/folders/10Lg0ShZwh_vUr3zBWbARBb6-AVhdoxV-
 - **Video tutorial** https://youtu.be/GZltkLBhoxQ
 
 ## Catatan
